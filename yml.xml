@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-04-14 12:00">
+  <shop>
+    <name>АЛЮКС</name>
+    <company>АЛЮКС</company>
+    <url>https://alux26.ru</url>
+
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+
+    <categories>
+      <category id="1">Окна</category>
+      <category id="2">Двери</category>
+      <category id="3">Остекление</category>
+      <category id="4">Фасады</category>
+      <category id="5">Перегородки</category>
+      <category id="6">Безрамные системы</category>
+      <category id="7">Раздвижные системы</category>
+      <category id="8">Балконы</category>
+    </categories>
+
+    <offers>
+
+      <offer id="1">
+        <name>Панорамное остекление и алюминиевые окна для частных домов в Ставрополе</name>
+        <url>https://alux26.ru/osteklenie-kottedga-stavropol</url>
+        <categoryId>1</categoryId>
+        <description>Проектирование, изготовление и монтаж панорамных алюминиевых окон и остекления для частных домов под ключ.</description>
+      </offer>
+
+      <offer id="2">
+        <name>Алюминиевые входные группы и двери с терморазрывом в Ставрополе</name>
+        <url>https://alux26.ru/vhodnie_gruppy_aliuminii_stavropol</url>
+        <categoryId>2</categoryId>
+        <description>Тёплые алюминиевые двери и входные группы для домов и коммерческих объектов. Производство и монтаж под ключ.</description>
+      </offer>
+
+      <offer id="3">
+        <name>Остекление террас и веранд под ключ в Ставрополе</name>
+        <url>https://alux26.ru/osteklenie-terras-stavropol</url>
+        <categoryId>3</categoryId>
+        <description>Панорамное остекление террас и веранд алюминиевыми конструкциями. Замер, производство, установка.</description>
+      </offer>
+
+      <offer id="4">
+        <name>Раздвижные алюминиевые системы HS и гармошка в Ставрополе</name>
+        <url>https://alux26.ru/aliuminievye_razdvizhnie_sistemy</url>
+        <categoryId>7</categoryId>
+        <description>Современные раздвижные алюминиевые системы для домов и коммерческих помещений под ключ.</description>
+      </offer>
+
+      <offer id="5">
+        <name>Замена и остекление балконов алюминием в Ставрополе</name>
+        <url>https://alux26.ru/zastekli-balkon-aliuminiem-alux</url>
+        <categoryId>8</categoryId>
+        <description>Алюминиевое остекление и замена балконных конструкций с повышенной прочностью и долговечностью.</description>
+      </offer>
+
+      <offer id="6">
+        <name>Фасадное и витражное остекление зданий в Ставрополе</name>
+        <url>https://alux26.ru/fasadnoe_osteklenie_stavropol</url>
+        <categoryId>4</categoryId>
+        <description>Проектирование и монтаж фасадных алюминиевых систем для коммерческих зданий и торговых объектов.</description>
+      </offer>
+
+      <offer id="7">
+        <name>Стеклянные алюминиевые перегородки для офисов в Ставрополе</name>
+        <url>https://alux26.ru/ofissnie-peregorodki-stavropol</url>
+        <categoryId>5</categoryId>
+        <description>Офисные перегородки из алюминия и стекла. Проектирование, изготовление и монтаж под ключ.</description>
+      </offer>
+
+      <offer id="8">
+        <name>Безрамные алюминиевые системы для террас и балконов в Ставрополе</name>
+        <url>https://alux26.ru/bezramnoe-osteklenie-stavropol</url>
+        <categoryId>6</categoryId>
+        <description>Современные безрамные стеклянные системы для террас, балконов и панорамного остекления.</description>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
